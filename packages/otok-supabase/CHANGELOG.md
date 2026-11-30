@@ -1,5 +1,13 @@
 # @kamod-ch/otok-supabase
 
+## 2.1.1
+
+### Patch Changes
+
+- 6d765ab: Update runtime dependencies (hono, ws) to latest patch versions.
+- Updated dependencies [6d765ab]
+  - @kamod-ch/otok@2.3.2
+
 ## 2.1.0
 
 ### Minor Changes

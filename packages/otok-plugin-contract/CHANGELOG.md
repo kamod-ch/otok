@@ -1,5 +1,12 @@
 # @kamod-ch/otok-plugin-contract
 
+## 2.1.2
+
+### Patch Changes
+
+- Updated dependencies [6d765ab]
+  - @kamod-ch/otok@2.3.2
+
 ## 2.1.1
 
 ### Patch Changes

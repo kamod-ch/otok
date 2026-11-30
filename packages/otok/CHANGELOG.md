@@ -1,5 +1,11 @@
 # otok
 
+## 2.3.2
+
+### Patch Changes
+
+- 6d765ab: Update runtime dependencies (hono, ws) to latest patch versions.
+
 ## 2.3.1
 
 ### Patch Changes
