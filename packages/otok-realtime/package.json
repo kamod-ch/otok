@@ -75,7 +75,7 @@
     "ws": "^8.23.1"
   },
   "peerDependencies": {
-    "@kamod-ch/otok": ">=2.3.1",
+    "@kamod-ch/otok": ">=2.3.2",
     "hono": ">=4"
   },
   "peerDependenciesMeta": {
