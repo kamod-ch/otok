@@ -97,16 +97,16 @@
     "@kamod-ch/otok-test": "workspace:*",
     "@kamod-ch/ui": "^2.2.0",
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "better-sqlite3": "^12.11.1",
-    "hono": "^4.13.20",
+    "hono": "^4.13.23",
     "kysely": "^0.29.9",
     "pg": "^8.23.1",
     "preact": "^11.2.0",
     "preact-render-to-string": "^6.8.3",
     "typescript": "~7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "@kamod-ch/icons": ">=1.0.0",

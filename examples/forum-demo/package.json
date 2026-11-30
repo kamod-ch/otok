@@ -20,8 +20,8 @@
   "devDependencies": {
     "@kamod-ch/otok-vite-plugin": "workspace:*",
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   }
 }

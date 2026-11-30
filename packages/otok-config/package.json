@@ -32,11 +32,11 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "hono": "^4.13.20",
+    "@types/node": "^26.6.11",
+    "hono": "^4.13.23",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "hono": ">=4",

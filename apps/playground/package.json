@@ -21,7 +21,7 @@
     "@kamod-ch/themes": "^0.2.2",
     "@kamod-ch/ui": "^2.2.0",
     "@preact/signals": "^2.11.4",
-    "hono": "^4.13.20",
+    "hono": "^4.13.23",
     "preact": "^11.2.0"
   },
   "devDependencies": {
@@ -30,10 +30,10 @@
     "@playwright/test": "^1.65.1",
     "@preact/preset-vite": "^2.10.6",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }

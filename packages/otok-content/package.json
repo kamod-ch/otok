@@ -53,9 +53,9 @@
   "devDependencies": {
     "@kamod-ch/otok": "workspace:*",
     "@types/markdown-it": "^14.2.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "~7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "@kamod-ch/otok": ">=2.3.1",
