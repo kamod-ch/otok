@@ -47,8 +47,8 @@
     "@kamod-ch/otok": "workspace:*",
     "@kamod-ch/otok-test": "workspace:*",
     "@types/node": "^26.6.11",
-    "hono": "^4.13.23",
-    "stripe": "^23.2.0",
+    "hono": "^4.13.24",
+    "stripe": "^23.3.0",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
   },

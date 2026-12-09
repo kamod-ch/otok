@@ -17,8 +17,8 @@
   },
   "devDependencies": {
     "@kamod-ch/brand": "^0.4.0",
-    "@kamod-ch/preactpress": "^3.3.0",
-    "preact": "^11.2.0",
+    "@kamod-ch/preactpress": "^3.3.2",
+    "preact": "^11.3.0",
     "typescript": "^7.0.2"
   }
 }

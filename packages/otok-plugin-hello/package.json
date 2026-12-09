@@ -34,7 +34,7 @@
   "devDependencies": {
     "@kamod-ch/otok": "workspace:*",
     "@types/node": "^26.6.11",
-    "hono": "^4.13.23",
+    "hono": "^4.13.24",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
   },

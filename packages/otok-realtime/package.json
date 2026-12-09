@@ -65,11 +65,11 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261129.1",
+    "@cloudflare/workers-types": "^5.20261207.1",
     "@kamod-ch/otok": "workspace:*",
     "@types/node": "^26.6.11",
     "@types/ws": "^8.18.2",
-    "hono": "^4.13.23",
+    "hono": "^4.13.24",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2",
     "ws": "^8.23.1"

@@ -15,13 +15,13 @@
     "better-sqlite3": "^12.11.1",
     "kysely": "^0.29.9",
     "otok-adapter-node": "workspace:*",
-    "preact": "^11.2.0"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@kamod-ch/otok-vite-plugin": "workspace:*",
     "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^26.6.11",
     "typescript": "~7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.2"
   }
 }
