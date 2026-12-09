@@ -56,9 +56,9 @@
     "@types/markdown-it": "^14.2.0",
     "@types/node": "^26.6.11",
     "better-sqlite3": "^12.11.1",
-    "hono": "^4.13.23",
+    "hono": "^4.13.24",
     "kysely": "^0.29.9",
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
   },
