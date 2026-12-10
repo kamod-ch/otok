@@ -1,5 +1,11 @@
 # otok
 
+## 2.3.3
+
+### Patch Changes
+
+- 412f319: Update dependencies (hono, preact) and sync scaffold template versions.
+
 ## 2.3.2
 
 ### Patch Changes

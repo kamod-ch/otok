@@ -1,5 +1,12 @@
 # @kamod-ch/otok-test
 
+## 2.1.3
+
+### Patch Changes
+
+- Updated dependencies [412f319]
+  - @kamod-ch/otok@2.3.3
+
 ## 2.1.2
 
 ### Patch Changes
