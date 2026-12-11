@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.11",
-    "@kamod-ch/otok": "^2.3.2",
+    "@kamod-ch/otok": "^2.3.3",
     "@kamod-ch/otok-kamod": "workspace:*",
     "@kamod-ch/themes": "^0.2.2",
     "@kamod-ch/ui": "^2.2.0",

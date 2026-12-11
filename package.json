@@ -36,7 +36,7 @@
     "typecheck": "pnpm -r --filter './packages/*' build && pnpm -r typecheck",
     "test": "pnpm -r --filter '!realtime-cloudflare' test",
     "test:e2e": "pnpm --filter playground test:e2e",
-    "version-packages": "pnpm dlx @changesets/cli version",
+    "version-packages": "pnpm dlx @changesets/cli version && pnpm sync:scaffold",
     "check": "pnpm check:scaffold && pnpm lint && pnpm format:check && pnpm typecheck && pnpm test && pnpm build",
     "api:check": "node ./scripts/check-api-stability.mjs",
     "api:snapshot:check": "node ./scripts/check-api-snapshot.mjs",
