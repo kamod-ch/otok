@@ -67,7 +67,7 @@
     "@kamod-ch/otok": "workspace:*",
     "@kamod-ch/otok-kysely": "workspace:*",
     "@kamod-ch/otok-test": "workspace:*",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "arktype": "^2.2.10",
     "preact": "^11.3.0",
     "typescript": "~7.0.2",

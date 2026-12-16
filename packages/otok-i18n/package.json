@@ -58,10 +58,10 @@
   "devDependencies": {
     "@kamod-ch/otok": "workspace:*",
     "@kamod-ch/otok-test": "workspace:*",
-    "@types/node": "^26.6.11",
-    "hono": "^4.13.24",
+    "@types/node": "^26.6.12",
+    "hono": "^4.13.27",
     "preact": "^11.3.0",
-    "preact-render-to-string": "^6.8.3",
+    "preact-render-to-string": "^6.8.4",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
   },

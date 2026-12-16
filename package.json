@@ -50,7 +50,7 @@
     "reproducible:check": "node ./scripts/reproducible-check.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "jsdom": "^27.4.0",
     "oxfmt": "0.79.0",
     "oxlint": "1.94.0",
