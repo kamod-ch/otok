@@ -1,6 +1,6 @@
 {
   "name": "@kamod-ch/preactpress-compat",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Compatibility layer for migrating PreactPress sites to Otok and @kamod-ch/otok-content.",
   "homepage": "https://github.com/kamod-ch/otok/tree/main/packages/preactpress-compat#readme",
   "bugs": {
@@ -41,7 +41,7 @@
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "@kamod-ch/otok": ">=2.3.3"
+    "@kamod-ch/otok": ">=2.3.4"
   },
   "engines": {
     "node": ">=20"

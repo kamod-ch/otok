@@ -1,5 +1,13 @@
 # @kamod-ch/preactpress-compat
 
+## 2.1.1
+
+### Patch Changes
+
+- Updated dependencies [2a07dd4]
+  - @kamod-ch/otok@2.3.4
+  - @kamod-ch/otok-content@2.1.1
+
 ## 2.1.0
 
 ### Minor Changes
