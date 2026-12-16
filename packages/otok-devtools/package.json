@@ -38,11 +38,11 @@
   "devDependencies": {
     "@kamod-ch/otok": "workspace:*",
     "@kamod-ch/otok-test": "workspace:*",
-    "@types/node": "^26.6.11",
-    "hono": "^4.13.24",
+    "@types/node": "^26.6.12",
+    "hono": "^4.13.27",
     "preact": "^11.3.0",
     "typescript": "~7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {

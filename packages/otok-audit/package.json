@@ -54,9 +54,9 @@
   "devDependencies": {
     "@kamod-ch/otok": "workspace:*",
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "better-sqlite3": "^12.11.1",
-    "hono": "^4.13.24",
+    "hono": "^4.13.27",
     "kysely": "^0.29.9",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
