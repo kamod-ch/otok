@@ -1,6 +1,6 @@
 {
   "name": "@kamod-ch/otok-realtime",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Typed SSE and WebSocket realtime for Otok — channels, rooms, presence, and scalable providers.",
   "homepage": "https://github.com/kamod-ch/otok/tree/main/packages/otok-realtime#readme",
   "bugs": {
@@ -75,7 +75,7 @@
     "ws": "^8.23.4"
   },
   "peerDependencies": {
-    "@kamod-ch/otok": ">=2.3.3",
+    "@kamod-ch/otok": ">=2.3.4",
     "hono": ">=4"
   },
   "peerDependenciesMeta": {

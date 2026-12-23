@@ -66,7 +66,7 @@
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "@kamod-ch/otok": ">=2.3.3",
+    "@kamod-ch/otok": ">=2.3.4",
     "hono": ">=4",
     "preact": ">=10"
   },
