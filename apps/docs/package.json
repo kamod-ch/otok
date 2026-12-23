@@ -19,6 +19,6 @@
     "@kamod-ch/brand": "^0.4.0",
     "@kamod-ch/preactpress": "^3.3.3",
     "preact": "^11.3.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }

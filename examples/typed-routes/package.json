@@ -12,7 +12,7 @@
     "@hono/node-server": "^2.1.13",
     "@kamod-ch/otok": "workspace:*",
     "@kamod-ch/otok-vite-plugin": "workspace:*",
-    "hono": "^4.13.27",
+    "hono": "^4.13.28",
     "otok-cli": "workspace:*",
     "preact": "^11.3.0"
   },
@@ -20,6 +20,6 @@
     "@hono/vite-dev-server": "^0.26.1",
     "@types/node": "^26.6.12",
     "typescript": "~7.0.2",
-    "vite": "^8.4.4"
+    "vite": "^8.4.5"
   }
 }
