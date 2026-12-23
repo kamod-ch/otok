@@ -21,19 +21,19 @@
     "@kamod-ch/themes": "^0.2.2",
     "@kamod-ch/ui": "^2.2.0",
     "@preact/signals": "^2.12.0",
-    "hono": "^4.13.27",
+    "hono": "^4.13.28",
     "preact": "^11.3.0"
   },
   "devDependencies": {
     "@hono/vite-dev-server": "^0.26.1",
     "@kamod-ch/otok-vite-plugin": "workspace:*",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@preact/preset-vite": "^2.10.6",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   }
 }

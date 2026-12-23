@@ -52,7 +52,7 @@
     "@kamod-ch/otok-test": "workspace:*",
     "@opentelemetry/api": "^1.10.0",
     "@types/node": "^26.6.12",
-    "hono": "^4.13.27",
+    "hono": "^4.13.28",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
   },

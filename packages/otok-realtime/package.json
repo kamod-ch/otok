@@ -65,14 +65,14 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261214.1",
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@kamod-ch/otok": "workspace:*",
     "@types/node": "^26.6.12",
     "@types/ws": "^8.18.2",
-    "hono": "^4.13.27",
+    "hono": "^4.13.28",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2",
-    "ws": "^8.23.2"
+    "ws": "^8.23.4"
   },
   "peerDependencies": {
     "@kamod-ch/otok": ">=2.3.3",
