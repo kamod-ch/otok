@@ -1,5 +1,11 @@
 # otok
 
+## 2.3.4
+
+### Patch Changes
+
+- 2a07dd4: Update runtime dependencies (markdown-it, ws, @aws-sdk/*, stripe, @supabase/supabase-js) to latest patch/minor versions.
+
 ## 2.3.3
 
 ### Patch Changes

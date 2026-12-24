@@ -1,5 +1,13 @@
 # @kamod-ch/otok-storage
 
+## 2.1.1
+
+### Patch Changes
+
+- 2a07dd4: Update runtime dependencies (markdown-it, ws, @aws-sdk/*, stripe, @supabase/supabase-js) to latest patch/minor versions.
+- Updated dependencies [2a07dd4]
+  - @kamod-ch/otok@2.3.4
+
 ## 2.1.0
 
 ### Minor Changes
