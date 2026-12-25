@@ -9,11 +9,17 @@ export function platformSupportsProcRss() {
 }
 
 export function readProcessRssKb(pid) {
-  const statusPath = `/proc/${pid}/status`;
-  if (!existsSync(statusPath)) return 0;
-  const status = readFileSync(statusPath, "utf8");
-  const match = /VmRSS:\s+(\d+)/.exec(status);
-  return match ? Number(match[1]) : 0;
+  try {
+    const status = readFileSync(`/proc/${pid}/status`, "utf8");
+    const match = /VmRSS:\s+(\d+)/.exec(status);
+    return match ? Number(match[1]) : 0;
+  } catch (error) {
+    // The process may exit between discovering its PID and reading its status.
+    if (error && (error.code === "ENOENT" || error.code === "ESRCH")) {
+      return 0;
+    }
+    throw error;
+  }
 }
 
 export function readProcessVmHwmKb(pid) {
@@ -57,11 +63,12 @@ export function collectProcessTreePids(rootPid) {
 export function sampleTreeRssKb(rootPid) {
   let rssSum = 0;
   let hwmSum = 0;
-  for (const pid of collectProcessTreePids(rootPid)) {
+  const pids = collectProcessTreePids(rootPid);
+  for (const pid of pids) {
     rssSum += readProcessRssKb(pid);
     hwmSum += readProcessVmHwmKb(pid);
   }
-  return { rssKb: rssSum, vmHwmKb: hwmSum, pids: collectProcessTreePids(rootPid).length };
+  return { rssKb: rssSum, vmHwmKb: hwmSum, pids: pids.length };
 }
 
 /**

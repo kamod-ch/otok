@@ -4,6 +4,7 @@ import { spawn } from "node:child_process";
 import { test } from "node:test";
 import {
   platformSupportsProcRss,
+  readProcessRssKb,
   collectProcessTreePids,
   sampleTreeRssKb,
   samplePeakTreeRss,
@@ -23,6 +24,11 @@ test("collectProcessTreePids includes child process on linux", async (t) => {
   const pids = collectProcessTreePids(child.pid);
   assert.ok(pids.includes(child.pid));
   child.kill("SIGKILL");
+});
+
+test("readProcessRssKb tolerates a process that has already exited", () => {
+  if (!platformSupportsProcRss()) return;
+  assert.equal(readProcessRssKb(2 ** 31 - 1), 0);
 });
 
 test("samplePeakTreeRss tracks growing tree on linux", async (t) => {
