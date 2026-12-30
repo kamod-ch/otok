@@ -1,5 +1,11 @@
 # @kamod-ch/otok-content
 
+## 2.1.2
+
+### Patch Changes
+
+- 027df28: Update runtime dependencies (markdown-it, @clack/prompts, @hono/node-server in the template).
+
 ## 2.1.1
 
 ### Patch Changes

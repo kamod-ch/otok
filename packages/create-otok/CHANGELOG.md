@@ -1,5 +1,11 @@
 # create-otok
 
+## 2.3.5
+
+### Patch Changes
+
+- 027df28: Update runtime dependencies (markdown-it, @clack/prompts, @hono/node-server in the template).
+
 ## 2.3.3
 
 ### Patch Changes
