@@ -14,7 +14,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.13",
+    "@hono/node-server": "^2.2.0",
     "@kamod-ch/otok": "workspace:*",
     "@kamod-ch/otok-kamod": "workspace:*",
     "@kamod-ch/otok-plugin-hello": "workspace:*",
@@ -33,7 +33,7 @@
     "@types/node": "^26.6.12",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }

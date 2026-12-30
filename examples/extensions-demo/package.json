@@ -21,6 +21,6 @@
     "@kamod-ch/otok-vite-plugin": "workspace:*",
     "@types/node": "^26.6.12",
     "typescript": "~7.0.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.6"
   }
 }
