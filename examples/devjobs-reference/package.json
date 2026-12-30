@@ -20,7 +20,7 @@
     "docker:down": "docker compose down"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.13",
+    "@hono/node-server": "^2.2.0",
     "@kamod-ch/otok": "workspace:*",
     "@kamod-ch/otok-auth": "workspace:*",
     "@kamod-ch/otok-i18n": "workspace:*",
@@ -50,9 +50,9 @@
     "@types/node": "^26.6.12",
     "otok-cli": "workspace:*",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "~7.0.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }

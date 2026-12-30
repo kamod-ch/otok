@@ -73,7 +73,7 @@
     "preact-render-to-string": "^6.8.4"
   },
   "devDependencies": {
-    "@hono/node-server": "^2.1.13",
+    "@hono/node-server": "^2.2.0",
     "@types/node": "^26.6.12",
     "jsdom": "^27.4.0",
     "kysely": "^0.29.10",
